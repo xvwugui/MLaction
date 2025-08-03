@@ -1,0 +1,32 @@
+# 环境名称，我们就叫它 ml_env (Machine Learning Environment)
+name: ml_env
+
+# 优先从 conda-forge 渠道下载包，它更新、更全
+channels:
+  - conda-forge
+  - defaults
+
+# 依赖包清单
+dependencies:
+  - python=3.10
+
+  # --- 核心数据处理库 ---
+  - numpy             # Python数值计算的基础，所有库的基石
+  - pandas            # 处理表格数据（如CSV, Excel）的王者
+
+  # --- 核心机器学习库 ---
+  - scikit-learn      # 最经典、最全面的传统机器学习算法库
+
+  # --- 核心可视化库 ---
+  - matplotlib        # Python 绘图的基础库
+  - seaborn           # 基于Matplotlib的更高级、更美观的统计绘图库
+  - plotly            # 用于创建交互式、动态的可视化图表
+
+  # --- 开发环境 ---
+  - jupyterlab        # 我们选择的交互式开发环境
+  - ipykernel         # 确保Jupyter能很好地识别和管理这个Conda环境
+
+  # --- 其他实用工具 ---
+  - pip
+  - pip:
+    - tqdm          # 一个非常优雅的进度条工具，在训练模型或处理数据时很有用
